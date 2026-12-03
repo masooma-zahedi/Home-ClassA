@@ -36,9 +36,9 @@ export default function Home() {
 /> */}
         {/* <StoryPage3 groupKey="alefba" wantedTitle="دوستِ جَدید"/> */}
         {/* <WordGameWithCategories initialCategory="وسایل مدرسه" />  */}
-        <StoryPage3 groupKey="kalemat" wantedTitle="بازی با خواهَر"/> 
+        <StoryPage3 groupKey="kalemat" wantedTitle="گُلِ مَغرور و کاکتوس"/> 
         {/* <StoryPage3 groupKey="dastan" wantedTitle="اَمیر در فُروشگاه"/> */}
-        <PersianMahjong/>
+        {/* <PersianMahjong/> */}
           {/* <SentenceBuilder/> */}
         {/* <SentenceObject/> */}
         {/* <MatchGame titleGame=""/> */}
@@ -50,7 +50,7 @@ export default function Home() {
           {/* <StoryPage3 groupKey="kalemat" wantedTitle="دُکمه‌ی گُمشُده"/> */}
         {/* <DragDropQuiz/> */}
           {/* <SpellingGame/> */}
-          <TypingQAImageSlider/>
+          {/* <TypingQAImageSlider/> */}
           {/* <MatchingLettersPicturs/> */}
     {/* <div className="container  mt-4" dir="rtl">
       <DragWriteBoxWithGuides textTitle="بچه ها نوشتن اسم و فامیل خود را یاد بگیرند." width={840} height={520} showGuides={true} downloadName="persian_practice.png"/>
